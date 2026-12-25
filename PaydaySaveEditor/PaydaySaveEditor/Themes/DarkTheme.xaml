@@ -1,0 +1,72 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <!-- Window Glass Overlay & Ambient Halos -->
+    <SolidColorBrush x:Key="GlassWindowOverlayBrush" Color="#260A101D" />
+    <SolidColorBrush x:Key="SidebarBrush" Color="#5C0E1525" />
+    <SolidColorBrush x:Key="HeaderBrush" Color="#480D1322" />
+    <SolidColorBrush x:Key="CardBrush" Color="#66141D30" />
+    <SolidColorBrush x:Key="CardHoverBrush" Color="#881B2740" />
+    <SolidColorBrush x:Key="CardElevatedBrush" Color="#8C182238" />
+    <SolidColorBrush x:Key="InputBrush" Color="#780B101B" />
+    <SolidColorBrush x:Key="PillTrackBrush" Color="#4D0A0F1A" />
+    <SolidColorBrush x:Key="PillThumbBrush" Color="#33FFFFFF" />
+    <SolidColorBrush x:Key="HoverWashBrush" Color="#1AFFFFFF" />
+    <SolidColorBrush x:Key="ActiveNavBrush" Color="#2638BDF8" />
+    <SolidColorBrush x:Key="DividerBrush" Color="#24FFFFFF" />
+    <SolidColorBrush x:Key="ScrollThumbBrush" Color="#4494A3B8" />
+    <SolidColorBrush x:Key="ScrollThumbHoverBrush" Color="#8894A3B8" />
+    <SolidColorBrush x:Key="DropZoneBgBrush" Color="#40101829" />
+    <SolidColorBrush x:Key="ToastBgBrush" Color="#D9121B2E" />
+
+    <!-- Specular Glass Border -->
+    <LinearGradientBrush x:Key="BorderGlassBrush" StartPoint="0,0" EndPoint="1,1">
+        <GradientStop Color="#50FFFFFF" Offset="0.0" />
+        <GradientStop Color="#16FFFFFF" Offset="0.45" />
+        <GradientStop Color="#2B38BDF8" Offset="1.0" />
+    </LinearGradientBrush>
+
+    <LinearGradientBrush x:Key="BorderSubtleBrush" StartPoint="0,0" EndPoint="1,1">
+        <GradientStop Color="#32FFFFFF" Offset="0.0" />
+        <GradientStop Color="#10FFFFFF" Offset="1.0" />
+    </LinearGradientBrush>
+
+    <!-- Ambient Glows -->
+    <RadialGradientBrush x:Key="AmbientGlowTopBrush" Center="0.2,0.1" GradientOrigin="0.2,0.1" RadiusX="0.65" RadiusY="0.65">
+        <GradientStop Color="#2438BDF8" Offset="0.0" />
+        <GradientStop Color="#0038BDF8" Offset="1.0" />
+    </RadialGradientBrush>
+
+    <RadialGradientBrush x:Key="AmbientGlowBottomBrush" Center="0.85,0.9" GradientOrigin="0.85,0.9" RadiusX="0.6" RadiusY="0.6">
+        <GradientStop Color="#206366F1" Offset="0.0" />
+        <GradientStop Color="#006366F1" Offset="1.0" />
+    </RadialGradientBrush>
+
+    <!-- Typography -->
+    <SolidColorBrush x:Key="TextPrimaryBrush" Color="#F8FAFC" />
+    <SolidColorBrush x:Key="TextSecondaryBrush" Color="#94A3B8" />
+    <SolidColorBrush x:Key="TextMutedBrush" Color="#64748B" />
+    <SolidColorBrush x:Key="TextOnAccentBrush" Color="#FFFFFF" />
+
+    <!-- Accents & Status -->
+    <SolidColorBrush x:Key="AccentBrush" Color="#38BDF8" />
+    <SolidColorBrush x:Key="AccentSoftBrush" Color="#2638BDF8" />
+    <LinearGradientBrush x:Key="AccentGradientBrush" StartPoint="0,0" EndPoint="1,1">
+        <GradientStop Color="#38BDF8" Offset="0.0" />
+        <GradientStop Color="#6366F1" Offset="1.0" />
+    </LinearGradientBrush>
+    <LinearGradientBrush x:Key="AccentGradientHoverBrush" StartPoint="0,0" EndPoint="1,1">
+        <GradientStop Color="#56CCF9" Offset="0.0" />
+        <GradientStop Color="#7C7FF5" Offset="1.0" />
+    </LinearGradientBrush>
+
+    <SolidColorBrush x:Key="SuccessBrush" Color="#34D399" />
+    <SolidColorBrush x:Key="SuccessSoftBrush" Color="#2434D399" />
+    <SolidColorBrush x:Key="WarningBrush" Color="#FBBF24" />
+    <SolidColorBrush x:Key="WarningSoftBrush" Color="#24FBBF24" />
+    <SolidColorBrush x:Key="DangerBrush" Color="#FB7185" />
+    <SolidColorBrush x:Key="DangerSoftBrush" Color="#24FB7185" />
+    <SolidColorBrush x:Key="PurpleBrush" Color="#C084FC" />
+    <SolidColorBrush x:Key="PurpleSoftBrush" Color="#24C084FC" />
+
+</ResourceDictionary>
